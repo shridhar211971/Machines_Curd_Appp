@@ -1,0 +1,222 @@
+[
+  {
+    "machineId": "M001",
+    "machineName": "Lathe Machine",
+    "manfDate": "2018-05-12",
+    "machineDescription": "A lathe machine is used for shaping metal or wood.",
+    "machineLife": "5 years 6 months",
+    "machineBreakdownPeriod": "14 months",
+    "machineOperatorName": "Ramesh Sharma",
+    "operatorMob": "9876543210",
+    "operatorEmail": "ramesh@example.com"
+  },
+  {
+    "machineId": "M002",
+    "machineName": "Milling Machine",
+    "manfDate": "2019-03-20",
+    "machineDescription": "Used to machine solid materials like metal.",
+    "machineLife": "6 years",
+    "machineBreakdownPeriod": "37 months",
+    "machineOperatorName": "Suresh Kumar",
+    "operatorMob": "9123456789",
+    "operatorEmail": "suresh@example.com"
+  },
+  {
+    "machineId": "M003",
+    "machineName": "Drilling Machine",
+    "manfDate": "2017-08-15",
+    "machineDescription": "Used for drilling holes in different materials.",
+    "machineLife": "7 years 2 months",
+    "machineBreakdownPeriod": "43 months",
+    "machineOperatorName": "Anita Singh",
+    "operatorMob": "9988776655",
+    "operatorEmail": "anita@example.com"
+  },
+  {
+    "machineId": "M004",
+    "machineName": "Grinding Machine",
+    "manfDate": "2020-01-10",
+    "machineDescription": "Used to grind metal surfaces to achieve fine finishes.",
+    "machineLife": "4 years",
+    "machineBreakdownPeriod": "27 months",
+    "machineOperatorName": "Rajesh Patel",
+    "operatorMob": "9871234567",
+    "operatorEmail": "rajesh@example.com"
+  },
+  {
+    "machineId": "M005",
+    "machineName": "CNC Machine",
+    "manfDate": "2021-07-05",
+    "machineDescription": "Computer-controlled machine for precision manufacturing.",
+    "machineLife": "8 years",
+    "machineBreakdownPeriod": "30 months",
+    "machineOperatorName": "Priya Verma",
+    "operatorMob": "9765432109",
+    "operatorEmail": "priya@example.com"
+  },
+  {
+    "machineId": "M006",
+    "machineName": "Shaper Machine",
+    "manfDate": "2016-11-22",
+    "machineDescription": "Used to produce flat surfaces on a workpiece.",
+    "machineLife": "9 years 3 months",
+    "machineBreakdownPeriod": "75 months",
+    "machineOperatorName": "Amit Joshi",
+    "operatorMob": "9654321098",
+    "operatorEmail": "amit@example.com"
+  },
+  {
+    "machineId": "M007",
+    "machineName": "Planer Machine",
+    "manfDate": "2015-06-18",
+    "machineDescription": "Used to cut large flat surfaces in a straight line.",
+    "machineLife": "10 years",
+    "machineBreakdownPeriod": "46 months",
+    "machineOperatorName": "Sunita Rao",
+    "operatorMob": "9543210987",
+    "operatorEmail": "sunita@example.com"
+  },
+  {
+    "machineId": "M008",
+    "machineName": "Press Machine",
+    "manfDate": "2018-12-01",
+    "machineDescription": "Used for forging and stamping metal sheets.",
+    "machineLife": "6 years 5 months",
+    "machineBreakdownPeriod": "36 months",
+    "machineOperatorName": "Vikram Singh",
+    "operatorMob": "9432109876",
+    "operatorEmail": "vikram@example.com"
+  },
+  {
+    "machineId": "M009",
+    "machineName": "Welding Machine",
+    "manfDate": "2019-09-15",
+    "machineDescription": "Used to join metal pieces together with heat.",
+    "machineLife": "7 years",
+    "machineBreakdownPeriod": "39 months",
+    "machineOperatorName": "Neha Gupta",
+    "operatorMob": "9321098765",
+    "operatorEmail": "neha@example.com"
+  },
+  {
+    "machineId": "M010",
+    "machineName": "Hydraulic Press",
+    "manfDate": "2020-04-20",
+    "machineDescription": "Used for heavy forging and shaping using hydraulic force.",
+    "machineLife": "5 years 8 months",
+    "machineBreakdownPeriod": "87 months",
+    "machineOperatorName": "Rahul Mehta",
+    "operatorMob": "9210987654",
+    "operatorEmail": "rahul@example.com"
+  },
+  {
+    "machineId": "M011",
+    "machineName": "Injection Molding Machine",
+    "manfDate": "2021-02-10",
+    "machineDescription": "Used for producing plastic parts by injecting molten plastic.",
+    "machineLife": "6 years",
+    "machineBreakdownPeriod": "24 months",
+    "machineOperatorName": "Kavita Sharma",
+    "operatorMob": "9109876543",
+    "operatorEmail": "kavita@example.com"
+  },
+  {
+    "machineId": "M012",
+    "machineName": "Extrusion Machine",
+    "manfDate": "2017-07-25",
+    "machineDescription": "Used to create objects of fixed cross-sectional profile.",
+    "machineLife": "8 years 2 months",
+    "machineBreakdownPeriod": "34 months",
+    "machineOperatorName": "Manish Kumar",
+    "operatorMob": "9876543201",
+    "operatorEmail": "manish@example.com"
+  },
+  {
+    "machineId": "M013",
+    "machineName": "Cutter Machine",
+    "manfDate": "2016-10-12",
+    "machineDescription": "Used to cut metal, wood, or plastic sheets.",
+    "machineLife": "9 years",
+    "machineBreakdownPeriod": "30 months",
+    "machineOperatorName": "Pooja Rathi",
+    "operatorMob": "9765432102",
+    "operatorEmail": "pooja@example.com"
+  },
+  {
+    "machineId": "M014",
+    "machineName": "Lathe CNC",
+    "manfDate": "2018-03-18",
+    "machineDescription": "Computer-controlled lathe for precision shaping.",
+    "machineLife": "5 years 6 months",
+    "machineBreakdownPeriod": "15 months",
+    "machineOperatorName": "Aakash Verma",
+    "operatorMob": "9654321093",
+    "operatorEmail": "aakash@example.com"
+  },
+  {
+    "machineId": "M015",
+    "machineName": "Grinding CNC",
+    "manfDate": "2019-11-05",
+    "machineDescription": "CNC machine for grinding surfaces accurately.",
+    "machineLife": "6 years 3 months",
+    "machineBreakdownPeriod": "20 months",
+    "machineOperatorName": "Sonia Kapoor",
+    "operatorMob": "9543210984",
+    "operatorEmail": "sonia@example.com"
+  },
+  {
+    "machineId": "M016",
+    "machineName": "Drill CNC",
+    "manfDate": "2020-08-20",
+    "machineDescription": "Computer-controlled drilling machine for precision holes.",
+    "machineLife": "5 years",
+    "machineBreakdownPeriod": "25 months",
+    "machineOperatorName": "Rohit Singh",
+    "operatorMob": "9432109873",
+    "operatorEmail": "rohit@example.com"
+  },
+  {
+    "machineId": "M017",
+    "machineName": "Shaper CNC",
+    "manfDate": "2017-05-30",
+    "machineDescription": "CNC shaper for flat surface machining.",
+    "machineLife": "7 years",
+    "machineBreakdownPeriod": "26 months",
+    "machineOperatorName": "Neelam Gupta",
+    "operatorMob": "9321098762",
+    "operatorEmail": "neelam@example.com"
+  },
+  {
+    "machineId": "M018",
+    "machineName": "Planer CNC",
+    "manfDate": "2016-02-12",
+    "machineDescription": "CNC planer for large workpieces with precision.",
+    "machineLife": "8 years",
+    "machineBreakdownPeriod": "35 months",
+    "machineOperatorName": "Amitabh Joshi",
+    "operatorMob": "9210987651",
+    "operatorEmail": "amitabh@example.com"
+  },
+  {
+    "machineId": "M019",
+    "machineName": "Hydraulic CNC Press",
+    "manfDate": "2018-09-10",
+    "machineDescription": "Hydraulic press with CNC control for heavy shaping.",
+    "machineLife": "5 years 10 months",
+    "machineBreakdownPeriod": "20 months",
+    "machineOperatorName": "Ritu Verma",
+    "operatorMob": "9109876540",
+    "operatorEmail": "ritu@example.com"
+  },
+  {
+    "machineId": "M020",
+    "machineName": "Welding CNC",
+    "manfDate": "2019-12-15",
+    "machineDescription": "CNC controlled welding for precise joins.",
+    "machineLife": "6 years 5 months",
+    "machineBreakdownPeriod": "30 month",
+    "machineOperatorName": "Sanjay Kumar",
+    "operatorMob": "9876543211",
+    "operatorEmail": "sanjay@example.com"
+  }
+]

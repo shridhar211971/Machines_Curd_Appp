@@ -1,0 +1,13 @@
+diff --git a/node_modules/recharts/es6/animation/JavascriptAnimate.js b/node_modules/recharts/es6/animation/JavascriptAnimate.js
+index 1e1d126..43a640d 100644
+--- a/node_modules/recharts/es6/animation/JavascriptAnimate.js
++++ b/node_modules/recharts/es6/animation/JavascriptAnimate.js
+@@ -1,5 +1,7 @@
+ import { useEffect, useRef, useState } from 'react';
+-import { noop } from 'es-toolkit';
++// import { noop } from 'es-toolkit';
++const noop = () => {};
++
+ import { resolveDefaultProps } from '../util/resolveDefaultProps';
+ import configUpdate from './configUpdate';
+ import { configEasing } from './easing';
